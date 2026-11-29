@@ -2,7 +2,7 @@
   "meta": {
     "title": "অ্যাডমিশন ক্যালেন্ডার ২০২৬-২৭",
     "session": "২০২৬-২৭",
-    "verificationDate": "2026-11-26",
+    "verificationDate": "2026-11-29",
     "scope": "বাংলাদেশের সরকারি বিশ্ববিদ্যালয়ের বিজ্ঞান / প্রকৌশল / প্রযুক্তি / কৃষি / মেডিকেল ভর্তি পরীক্ষা। বেসরকারি বিশ্ববিদ্যালয় এবং মানবিক ও ব্যবসায় শিক্ষা ইউনিট অন্তর্ভুক্ত নয়।",
     "totalEntries": 23,
     "totalUniversities": 49,
@@ -16,7 +16,7 @@
       "name": "University of Dhaka (DU)",
       "unit": "Science Unit / Ka Unit",
       "category": "Independent",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "circularPublished": "Yes — 05-Nov-2026",
       "appStart": "2026-11-11",
       "appClose": "2026-11-28",
@@ -1284,7 +1284,7 @@
       "location": "Dhaka",
       "system": "Independent",
       "unit": "Science Unit / Ka Unit",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": null,
       "website": "https://admission.eis.du.ac.bd",
       "notes": "Seats 1,891 reported, not verified on portal"
