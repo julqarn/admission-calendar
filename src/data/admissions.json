@@ -2,13 +2,13 @@
   "meta": {
     "title": "অ্যাডমিশন ক্যালেন্ডার ২০২৬-২৭",
     "session": "২০২৬-২৭",
-    "verificationDate": "2026-12-01",
+    "verificationDate": "2026-12-05",
     "scope": "বাংলাদেশের সরকারি বিশ্ববিদ্যালয়ের বিজ্ঞান / প্রকৌশল / প্রযুক্তি / কৃষি / মেডিকেল ভর্তি পরীক্ষা। বেসরকারি বিশ্ববিদ্যালয় এবং মানবিক ও ব্যবসায় শিক্ষা ইউনিট অন্তর্ভুক্ত নয়।",
     "totalEntries": 23,
     "totalUniversities": 49,
     "distinctUniversities": 48,
     "totalSources": 38,
-    "totalNotices": 18
+    "totalNotices": 19
   },
   "entries": [
     {
@@ -54,7 +54,7 @@
       "name": "DGME — Unified Medical Admission (MBBS)",
       "unit": "MBBS",
       "category": "Medical & Dental",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "circularPublished": "Yes — 25-Nov-2026",
       "appStart": "2026-11-25",
       "appClose": "2026-12-03",
@@ -100,7 +100,7 @@
       "name": "DGME — Unified Medical Admission (BDS)",
       "unit": "BDS",
       "category": "Medical & Dental",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "circularPublished": "Yes — 25-Nov-2026",
       "appStart": "2026-11-25",
       "appClose": "2026-12-03",
@@ -788,23 +788,23 @@
       "name": "AFMC — Armed Forces Medical College",
       "unit": "MBBS",
       "category": "Medical & Dental",
-      "status": "Not Yet Announced",
-      "circularPublished": null,
-      "appStart": null,
-      "appClose": null,
-      "fee": null,
-      "examDate": null,
-      "examTime": null,
-      "examStartTime": null,
+      "status": "Application Ongoing",
+      "circularPublished": "Yes — 26-Nov-2026",
+      "appStart": "2026-11-29",
+      "appClose": "2027-01-04",
+      "fee": "1,000",
+      "examDate": "2027-01-15",
+      "examTime": "10:00–11:15",
+      "examStartTime": "10:00",
       "centres": null,
       "admitCard": null,
       "admitStart": null,
       "admitEnd": null,
       "resultDate": null,
-      "eligibility": null,
+      "eligibility": "SSC/HSC 2024 or 2025; combined GPA ≥9.00, ≥4.00 in each, HSC Biology GPA ≥4.00",
       "website": "https://afmc.edu.bd",
-      "circularLink": null,
-      "notes": "Government-run, BUP degree; combined AFMC / Army Medical Colleges test. 2026-27 circular not published as of 24-Nov-2026.",
+      "circularLink": "https://afmc.teletalk.com.bd/docs/AFMC%20Admission%20Notice.pdf",
+      "notes": "Government-run, BUP degree; combined AFMC / Army Medical Colleges test. 2026-27 admission notice/instruction dated 26-Nov-2026; online application 29-Nov-2026 12:00 to 04-Jan-2027 23:59 via afmc.teletalk.com.bd; fee 1,000 via prepaid Teletalk within 24 hours of applying; test 15-Jan-2027 10:00–11:15. Details confirmed from the official Teletalk advertisement PDF.",
       "gpaRule": null
     }
   ],
@@ -900,7 +900,7 @@
       "location": "Nationwide",
       "system": "Medical & Dental",
       "unit": "MBBS",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": null,
       "website": "https://dgme.gov.bd",
       "notes": "System, not a university — covers govt + private medical colleges"
@@ -912,7 +912,7 @@
       "location": "Nationwide",
       "system": "Medical & Dental",
       "unit": "BDS",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": null,
       "website": "https://dgme.gov.bd",
       "notes": "System, not a university — covers govt + private dental colleges/units"
@@ -924,7 +924,7 @@
       "location": "Dhaka",
       "system": "Medical & Dental",
       "unit": "MBBS",
-      "status": "Not Yet Announced",
+      "status": "Application Ongoing",
       "seats": null,
       "website": "https://afmc.edu.bd",
       "notes": "Govt-run, BUP degree"
@@ -1830,6 +1830,13 @@
       "title": "বুটেক্সে আবেদন শুরুর তারিখ পেছাল",
       "body": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয়ের (বুটেক্স) B.Sc. in Textile Engineering ভর্তির অনলাইন আবেদন ১ ডিসেম্বর ২০২৬-এর পরিবর্তে ১০ ডিসেম্বর ২০২৬ থেকে শুরু হবে; চলবে ১০ জানুয়ারি ২০২৭ পর্যন্ত। ভর্তি বিজ্ঞপ্তির অন্যান্য সময়সূচি অপরিবর্তিত থাকবে। আবেদন: butex.edu.bd।",
       "entryId": 14
+    },
+    {
+      "id": 19,
+      "date": "2026-12-05",
+      "title": "এমবিবিএস ও বিডিএসে আবেদন শেষ",
+      "body": "এমবিবিএস ও বিডিএস কোর্সে অনলাইন আবেদন ৩ ডিসেম্বর ২০২৬ রাত ১১:৫৯-এ শেষ হয়েছে; ফি জমার শেষ তারিখ ছিল ৪ ডিসেম্বর। ভর্তি পরীক্ষা ১৮ ডিসেম্বর ২০২৬, সকাল ১০:০০–১১:১৫।",
+      "entryId": 2
     }
   ]
 }
