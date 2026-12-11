@@ -2,13 +2,13 @@
   "meta": {
     "title": "অ্যাডমিশন ক্যালেন্ডার ২০২৬-২৭",
     "session": "২০২৬-২৭",
-    "verificationDate": "2026-12-05",
+    "verificationDate": "2026-12-11",
     "scope": "বাংলাদেশের সরকারি বিশ্ববিদ্যালয়ের বিজ্ঞান / প্রকৌশল / প্রযুক্তি / কৃষি / মেডিকেল ভর্তি পরীক্ষা। বেসরকারি বিশ্ববিদ্যালয় এবং মানবিক ও ব্যবসায় শিক্ষা ইউনিট অন্তর্ভুক্ত নয়।",
     "totalEntries": 23,
     "totalUniversities": 49,
     "distinctUniversities": 48,
-    "totalSources": 38,
-    "totalNotices": 19
+    "totalSources": 45,
+    "totalNotices": 26
   },
   "entries": [
     {
@@ -149,20 +149,20 @@
       "status": "Application Ongoing",
       "circularPublished": "Yes — 11-Nov-2026",
       "appStart": "2026-11-25",
-      "appClose": "2026-12-10",
+      "appClose": "2026-12-11",
       "fee": "1,200",
       "examDate": "2027-01-01",
       "examTime": "10:00–11:00",
       "examStartTime": "10:00",
       "centres": "Dhaka (reported)",
-      "admitCard": null,
-      "admitStart": null,
-      "admitEnd": null,
+      "admitCard": "18-Dec-2026 to 25-Dec-2026",
+      "admitStart": "2026-12-18",
+      "admitEnd": "2026-12-25",
       "resultDate": null,
       "eligibility": "SSC 2023 or 2024, HSC 2026 only, no second-timers; combined ≥7.00, ≥3.00 each",
       "website": "https://admission.jnu.ac.bd",
       "circularLink": null,
-      "notes": "Application opened 25-Nov-2026 at 12:00 noon; closes 10-Dec-2026 11:59 PM. Verified against the official circular (11-Nov-2026) and the 25-Nov-2026 opening check. Supersedes Aug-2026 announcement.",
+      "notes": "Application opened 25-Nov-2026 at 12:00 noon; closes 10-Dec-2026 11:59 PM. Verified against the official circular (11-Nov-2026) and the 25-Nov-2026 opening check. Supersedes Aug-2026 announcement. Extended by one day: applications now close 11-Dec-2026 11:59 PM (verified on jnuadmission.com Important Dates, 11-Dec-2026 — no separate extension notice published). Admit card download 18–25 Dec 2026.",
       "gpaRule": {
         "sscYears": [
           2023,
@@ -226,7 +226,7 @@
       "name": "KUET — Khulna University of Engineering & Technology",
       "unit": "Engineering",
       "category": "Engineering",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "circularPublished": "Yes — 03-Nov-2026",
       "appStart": "2026-11-10",
       "appClose": "2026-12-10",
@@ -242,7 +242,7 @@
       "eligibility": "SSC 2023/2024 GPA ≥4.00; HSC 2026 — Maths, Physics, Chemistry, English each ≥4.00, combined ≥16.00",
       "website": "https://admission.kuet.ac.bd",
       "circularLink": "https://admission.kuet.ac.bd",
-      "notes": "CONFLICT: Daily Campus reports exam 09-Jan-2027 and result 22-Jan-2027; official portal says 08-Jan-2027 / 21-Jan-2027 — use portal. Eligible list 20-Dec-2026; seats 1,105.",
+      "notes": "CONFLICT: Daily Campus reports exam 09-Jan-2027 and result 22-Jan-2027; official portal says 08-Jan-2027 / 21-Jan-2027 — use portal. Eligible list 20-Dec-2026; seats 1,105. Applications closed 10-Dec-2026 as scheduled — verified 11-Dec-2026 on admission.kuet.ac.bd (sign-up disabled, no extension notice; homepage banner is stale).",
       "gpaRule": {
         "sscYears": [
           2023,
@@ -415,7 +415,7 @@
       "eligibility": null,
       "website": "https://www.cuet.ac.bd",
       "circularLink": null,
-      "notes": "Exam date 23-Jan-2027 is TENTATIVE / PROBABLE only (announced 19-Sep-2026, pending Academic Council approval). Seats 931 is a 2024-25 figure — not confirmed for 2026-27.",
+      "notes": "Exam date 23-Jan-2027 is TENTATIVE / PROBABLE only (announced 19-Sep-2026, pending Academic Council approval). Seats 931 is a 2024-25 figure — not confirmed for 2026-27. Live check 11-Dec-2026: the 19-Sep-2026 news detail page returns \"Data Not Found\" and the Admission section states no test is scheduled — 23-Jan-2027 remains tentative only.",
       "gpaRule": null
     },
     {
@@ -447,23 +447,23 @@
       "name": "RUET — Rajshahi University of Engineering & Technology",
       "unit": "Engineering",
       "category": "Engineering",
-      "status": "Exam Date Announced",
-      "circularPublished": null,
-      "appStart": null,
-      "appClose": null,
+      "status": "Circular Published",
+      "circularPublished": "Yes — 02-Dec-2026",
+      "appStart": "2026-12-12",
+      "appClose": "2027-01-07",
       "fee": null,
       "examDate": "2027-01-28",
-      "examTime": null,
-      "examStartTime": "11:00",
+      "examTime": "10:00–12:00 (MCQ); 12:30–13:30 (Drawing)",
+      "examStartTime": "10:00",
       "centres": "RUET, Rajshahi and BUET, Dhaka",
-      "admitCard": null,
-      "admitStart": null,
+      "admitCard": "From 18-Jan-2027",
+      "admitStart": "2027-01-18",
       "admitEnd": null,
       "resultDate": null,
       "eligibility": "SSC 2023/2024 GPA ≥4.00; HSC 2026 — Maths+Physics+Chemistry combined ≥13.00, ≥4.00 each",
       "website": "https://www.ruet.ac.bd",
-      "circularLink": null,
-      "notes": "Date announced 18-Nov-2026 by Steering Committee; no 2026-27 circular found on ruet.ac.bd as of 24-Nov-2026; moved from 14-Jan-2027; shortlist top 18,000; seats 1,235.",
+      "circularLink": "https://www.ruet.ac.bd/notice/undergraduate-admission-circular-of-ruet-for-2026-27-session",
+      "notes": "Date announced 18-Nov-2026 by Steering Committee; no 2026-27 circular found on ruet.ac.bd as of 24-Nov-2026; moved from 14-Jan-2027; shortlist top 18,000; seats 1,235. Circular published 02-Dec-2026 (ruet.ac.bd): online applications 12-Dec-2026 10:00 to 07-Jan-2027 17:00; fee payment deadline 10-Jan-2027 12:00; eligible list 14-Jan-2027 17:00; admit card from 18-Jan-2027 17:00; exam 28-Jan-2027 (MCQ 10:00–12:00, Freehand Drawing & Visual Spatial Intelligence 12:30–13:30); results about 08-Feb-2027. Fee amount not legible in the scanned circular — not added.",
       "gpaRule": {
         "sscYears": [
           2023,
@@ -490,7 +490,7 @@
       "name": "BUTEX — Bangladesh University of Textiles",
       "unit": "B.Sc. in Textile Engineering",
       "category": "Engineering",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "circularPublished": "Yes — 19-Nov-2026",
       "appStart": "2026-12-10",
       "appClose": "2027-01-10",
@@ -506,7 +506,7 @@
       "eligibility": "HSC 2026 only, no second-time; SSC & HSC GPA ≥4.00; Maths+Physics+Chemistry+English combined ≥16.50, ≥3.50 each",
       "website": "https://www.butex.edu.bd",
       "circularLink": "https://www.butex.edu.bd/bsc-in-textile-engineering-undergraduate-admission-l1-t1-2026-27-circular/",
-      "notes": "Application start postponed to 10-Dec-2026 per BUTEX notice dated 30-Nov-2026 (other schedule unchanged); closing 10-Jan-2027 confirmed in the official circular PDF. Admit window 17-28 Jan vs 17-24 Jan in secondary summaries — verify on butex.edu.bd. Eligible list 15-Jan-2027 (top 14,000); seats 630.",
+      "notes": "Application start postponed to 10-Dec-2026 per BUTEX notice dated 30-Nov-2026 (other schedule unchanged); closing 10-Jan-2027 confirmed in the official circular PDF. Admit window 17-28 Jan vs 17-24 Jan in secondary summaries — verify on butex.edu.bd. Eligible list 15-Jan-2027 (top 14,000); seats 630. Verified opened 10-Dec-2026: 30-Nov-2026 notice (memo বুটেক্স/একা/১৭/২০২৫/৯২৬) in effect, no further delay; applications by SMS to 16222.",
       "gpaRule": {
         "hscYears": [
           2026
@@ -531,14 +531,14 @@
       "name": "University of Chittagong (CU)",
       "unit": "A Unit — Science",
       "category": "Independent",
-      "status": "Exam Date Announced",
-      "circularPublished": "No — schedule notice only, 23-Aug-2026",
-      "appStart": null,
-      "appClose": null,
+      "status": "Application Ongoing",
+      "circularPublished": "Yes — 10-Dec-2026",
+      "appStart": "2026-12-10",
+      "appClose": "2027-01-10",
       "fee": null,
       "examDate": "2027-01-30",
       "examTime": null,
-      "examStartTime": "11:00",
+      "examStartTime": "10:30",
       "centres": "CU campus (Chattogram), DU campus (Dhaka), RU campus (Rajshahi)",
       "admitCard": null,
       "admitStart": null,
@@ -547,7 +547,7 @@
       "eligibility": "Reported only — SSC 2023/2024, HSC 2025/2026, combined ≥8.00, SSC ≥4.00, HSC ≥3.00 — confirm in full circular",
       "website": "https://admission.cu.ac.bd",
       "circularLink": null,
-      "notes": "CONFLICT: application start 10-Dec-2026 (Prothom Alo / Daily Star) vs 20-Dec-2026 (TBS) to 10-Jan-2027 — unresolved 24-Nov-2026; portal under maintenance. Exam 30-Jan-2027 is probable, not in a full circular. Fee Not Announced (1,000 is the 2025-26 fee).",
+      "notes": "Application 10-Dec-2026 16:00 to 10-Jan-2027 23:59 confirmed on admission.cu.ac.bd (Application Period Active, verified 11-Dec-2026); payment/correction last date 12-Jan-2027. Exams 10:30 AM: A 30-Jan-2027, C 29-Jan, B1 03-Feb, B2 04-Feb, B 05-Feb, D 06-Feb, D1 08-Feb-2027; centres Chattogram, Dhaka, Rajshahi. Fee Not Announced (1,000 is the 2025-26 fee). Eligibility still reported-only — confirm in full circular.",
       "gpaRule": {
         "sscYears": [
           2023,
@@ -612,10 +612,10 @@
       "name": "Khulna University (KU)",
       "unit": "Units A (Science, Engineering & Technology) & B (Life Science)",
       "category": "Independent",
-      "status": "Exam Date Announced",
-      "circularPublished": "No — test-date notice only",
-      "appStart": null,
-      "appClose": null,
+      "status": "Application Ongoing",
+      "circularPublished": "Yes — 10-Dec-2026",
+      "appStart": "2026-12-10",
+      "appClose": "2027-01-10",
       "fee": null,
       "examDate": "2027-02-04",
       "examTime": null,
@@ -625,10 +625,10 @@
       "admitStart": null,
       "admitEnd": null,
       "resultDate": null,
-      "eligibility": null,
+      "eligibility": "Units A & B: total GPA ≥8.00; Unit C: total GPA ≥7.00; Unit D: SSC ≥3.25, HSC ≥3.25, English ≥3.00",
       "website": "https://www.ku.ac.bd",
       "circularLink": null,
-      "notes": "Originally 17-18 Dec 2026, rescheduled 10-Nov-2026 to 04-Feb-2027 (A & B); C & D 05-Feb-2027. Full circular not published; detailed info to be published later.",
+      "notes": "Applications 10-Dec-2026–10-Jan-2027 confirmed on admission.ku.ac.bd (\"Open now\", verified 11-Dec-2026); A & B units 04-Feb-2027, C & D 05-Feb-2027; result 22-Feb-2027; 29 disciplines, 1,109 seats. Fee shown only as \"Dynamic fee\" — no fixed amount on the portal.",
       "gpaRule": null
     },
     {
@@ -697,7 +697,7 @@
       "eligibility": null,
       "website": "https://www.cou.ac.bd",
       "circularLink": null,
-      "notes": "Application 10-31 Dec 2026 is REPORTED (some posts say 10-30 Dec) — not in a full circular. Centres reported, Dhaka unconfirmed.",
+      "notes": "Application 10-31 Dec 2026 is REPORTED (some posts say 10-30 Dec) — not in a full circular. Centres reported, Dhaka unconfirmed. Checked cou.ac.bd 11-Dec-2026: no 2026-27 UG admission notice on the official site at all; press reports opening postponed to 15-Dec-2026 (deadline 31-Dec) — unconfirmed officially; recheck on 16-Dec-2026.",
       "gpaRule": null
     },
     {
@@ -738,10 +738,10 @@
       "name": "GST Cluster — General, Science & Technology (20 universities)",
       "unit": "A Unit — Science",
       "category": "GST Cluster",
-      "status": "Exam Date Announced",
-      "circularPublished": null,
-      "appStart": null,
-      "appClose": null,
+      "status": "Circular Published",
+      "circularPublished": "Yes — Dec-2026",
+      "appStart": "2026-12-15",
+      "appClose": "2027-01-15",
       "fee": null,
       "examDate": "2027-03-27",
       "examTime": "11:00–12:00",
@@ -751,10 +751,10 @@
       "admitStart": null,
       "admitEnd": null,
       "resultDate": null,
-      "eligibility": null,
+      "eligibility": "A Unit: SSC & HSC GPA ≥3.00 each, total ≥6.50; B & C Units: ≥2.75 each, total ≥6.00",
       "website": "https://gstadmission.ac.bd",
       "circularLink": null,
-      "notes": "Exam date announced after VC meeting 17-Sep-2026; full circular NOT published — application dates, fee, GPA and centres to come later via circular. B Unit 19-Mar-2027, C & D Units 20-Mar-2027. Total seats 16,093 across 20 universities. Coordinator: PSTU. gstadmission.ac.bd returned 403 on 24-Nov-2026.",
+      "notes": "2026-27 circular on gstadmission.ac.bd (verified 11-Dec-2026): applications 15-Dec-2026 12:00 to 15-Jan-2027 23:59; exams C 19-Mar-2027, B 20-Mar-2027, A 27-Mar-2027, 11:00–12:00; Architecture drawing test 27-Mar-2027 15:00–16:00. Fee not shown in the circular; 2026-27 prospectus not yet posted (only 2025-26 available). B Unit 19-Mar-2027, C & D Units 20-Mar-2027. Total seats 16,093 across 20 universities. Coordinator: PSTU.",
       "gpaRule": null
     },
     {
@@ -828,7 +828,7 @@
       "location": "Khulna",
       "system": "Engineering",
       "unit": "Engineering",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": 1105,
       "website": "https://admission.kuet.ac.bd",
       "notes": null
@@ -840,7 +840,7 @@
       "location": "Rajshahi",
       "system": "Engineering",
       "unit": "Engineering",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 1235,
       "website": "https://www.ruet.ac.bd",
       "notes": null
@@ -876,7 +876,7 @@
       "location": "Dhaka",
       "system": "Engineering",
       "unit": "B.Sc. in Textile Engineering",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 630,
       "website": "https://www.butex.edu.bd",
       "notes": null
@@ -1044,7 +1044,7 @@
       "location": "Kushtia",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 2515,
       "website": "https://gstadmission.ac.bd",
       "notes": "GST total seats 16,093"
@@ -1056,7 +1056,7 @@
       "location": "Tangail",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 875,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1068,7 +1068,7 @@
       "location": "Patuakhali",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 950,
       "website": "https://gstadmission.ac.bd",
       "notes": "GST seat pool (all units); agri faculties via Agriculture Cluster — duplicate university, different seat pool"
@@ -1080,7 +1080,7 @@
       "location": "Noakhali",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 1611,
       "website": "https://gstadmission.ac.bd",
       "notes": "Joint convener (VC, NSTU)"
@@ -1092,7 +1092,7 @@
       "location": "Trishal, Mymensingh",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 1175,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1104,7 +1104,7 @@
       "location": "Jashore",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 1030,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1116,7 +1116,7 @@
       "location": "Pabna",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 830,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1128,7 +1128,7 @@
       "location": "Rangpur",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 1395,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1140,7 +1140,7 @@
       "location": "Gopalganj",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 1580,
       "website": "https://gstadmission.ac.bd",
       "notes": "Formerly BSMRSTU"
@@ -1152,7 +1152,7 @@
       "location": "Barishal",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 1570,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1164,7 +1164,7 @@
       "location": "Rangamati",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 190,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1176,7 +1176,7 @@
       "location": "Sirajganj",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 850,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1188,7 +1188,7 @@
       "location": "Gazipur",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 220,
       "website": "https://gstadmission.ac.bd",
       "notes": "Formerly Gazipur Digital University"
@@ -1200,7 +1200,7 @@
       "location": "Netrokona",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 390,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1212,7 +1212,7 @@
       "location": "Jamalpur",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 204,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1224,7 +1224,7 @@
       "location": "Chandpur",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 90,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1236,7 +1236,7 @@
       "location": "Kishoreganj",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 126,
       "website": "https://gstadmission.ac.bd",
       "notes": "Bangabandhu Sheikh Mujibur Rahman University, Kishoreganj"
@@ -1248,7 +1248,7 @@
       "location": "Sunamganj",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 172,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1260,7 +1260,7 @@
       "location": "Pirojpur",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 160,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1272,7 +1272,7 @@
       "location": "Naogaon",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": 160,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1308,7 +1308,7 @@
       "location": "Chattogram",
       "system": "Independent",
       "unit": "A Unit — Science",
-      "status": "Exam Date Announced",
+      "status": "Application Ongoing",
       "seats": null,
       "website": "https://admission.cu.ac.bd",
       "notes": "Full circular not published"
@@ -1356,8 +1356,8 @@
       "location": "Khulna",
       "system": "Independent",
       "unit": "Units A & B",
-      "status": "Exam Date Announced",
-      "seats": null,
+      "status": "Application Ongoing",
+      "seats": 1109,
       "website": "https://www.ku.ac.bd",
       "notes": null
     },
@@ -1702,6 +1702,62 @@
       "verified": "Circular published 25-Nov-2026; application 25-Nov-2026 18:30–03-Dec-2026 23:59, fee 1,000 (prepaid Teletalk) until 04-Dec-2026, admit 14–17-Dec-2026, exam 18-Dec-2026 10:00–11:15; combined GPA ≥8.50, HSC Biology ≥3.50",
       "sourceDate": "25-Nov-2026",
       "status": "Verified — official circular PDF (rehosted by Dainik Shiksha)"
+    },
+    {
+      "system": "Independent — JnU",
+      "source": "JnU official admission portal (jnuadmission.com)",
+      "url": "https://admission.jnu.ac.bd",
+      "verified": "Application extended one day to 11-Dec-2026 23:59 (Important Dates table, 'Going on'); admit card download 18-25 Dec 2026; exam 01-Jan-2027",
+      "sourceDate": "11-Dec-2026",
+      "status": "Verified — official portal"
+    },
+    {
+      "system": "Engineering — KUET",
+      "source": "KUET official admission portal",
+      "url": "https://admission.kuet.ac.bd",
+      "verified": "Applications closed 10-Dec-2026 as scheduled; sign-up disabled, no extension notice (banner stale)",
+      "sourceDate": "11-Dec-2026",
+      "status": "Verified — official portal"
+    },
+    {
+      "system": "Independent — CoU",
+      "source": "CoU official site",
+      "url": "https://www.cou.ac.bd",
+      "verified": "No 2026-27 UG admission notice on cou.ac.bd as of 11-Dec-2026; neither 10-Dec opening nor 15-Dec postponement confirmed officially",
+      "sourceDate": "11-Dec-2026",
+      "status": "Verified — official site checked, unconfirmed"
+    },
+    {
+      "system": "Engineering — RUET",
+      "source": "RUET official notice",
+      "url": "https://www.ruet.ac.bd/notice/undergraduate-admission-circular-of-ruet-for-2026-27-session",
+      "verified": "Circular 02-Dec-2026: applications 12-Dec-2026 10:00 to 07-Jan-2027 17:00; fee payment to 10-Jan-2027 12:00; eligible list 14-Jan; admit from 18-Jan; exam 28-Jan-2027; results about 08-Feb-2027",
+      "sourceDate": "02-Dec-2026",
+      "status": "Verified — official notice"
+    },
+    {
+      "system": "Independent — CU",
+      "source": "CU official admission portal",
+      "url": "https://admission.cu.ac.bd",
+      "verified": "Application Period Active: registration 10-Dec-2026 16:00 to 10-Jan-2027 23:59; payment/correction to 12-Jan-2027; exams A 30-Jan, C 29-Jan, B1 03-Feb, B2 04-Feb, B 05-Feb, D 06-Feb, D1 08-Feb-2027, 10:30 AM",
+      "sourceDate": "11-Dec-2026",
+      "status": "Verified — official portal"
+    },
+    {
+      "system": "Independent — KU",
+      "source": "KU official news + admission portal",
+      "url": "https://www.ku.ac.bd/news-details/2916",
+      "verified": "Applications 10-Dec-2026 to 10-Jan-2027, open now; A & B units 04-Feb-2027, C & D 05-Feb-2027; result 22-Feb-2027; 29 disciplines, 1,109 seats; eligibility A&B total 8.00, C 7.00, D 3.25/3.25 English 3.00; fee 'Dynamic fee' only",
+      "sourceDate": "10-Dec-2026",
+      "status": "Verified — official site"
+    },
+    {
+      "system": "GST Cluster",
+      "source": "GST official portal",
+      "url": "https://gstadmission.ac.bd",
+      "verified": "2026-27 circular: applications 15-Dec-2026 12:00 to 15-Jan-2027 23:59; exams C 19-Mar, B 20-Mar, A 27-Mar-2027 11:00-12:00; Architecture drawing 27-Mar 15:00-16:00; eligibility A 3.00/6.50, B&C 2.75/6.00; fee not shown",
+      "sourceDate": "11-Dec-2026",
+      "status": "Verified — official portal"
     }
   ],
   "notices": [
@@ -1837,6 +1893,55 @@
       "title": "এমবিবিএস ও বিডিএসে আবেদন শেষ",
       "body": "এমবিবিএস ও বিডিএস কোর্সে অনলাইন আবেদন ৩ ডিসেম্বর ২০২৬ রাত ১১:৫৯-এ শেষ হয়েছে; ফি জমার শেষ তারিখ ছিল ৪ ডিসেম্বর। ভর্তি পরীক্ষা ১৮ ডিসেম্বর ২০২৬, সকাল ১০:০০–১১:১৫।",
       "entryId": 2
+    },
+    {
+      "id": 20,
+      "date": "2026-12-10",
+      "title": "বুটেক্সে আবেদন শুরু",
+      "body": "বাংলাদেশ টেক্সটাইল বিশ্ববিদ্যালয়ের (বুটেক্স) B.Sc. in Textile Engineering ভর্তির আবেদন আজ ১০ ডিসেম্বর ২০২৬ থেকে শুরু হয়েছে; চলবে ১০ জানুয়ারি ২০২৭ পর্যন্ত। আবেদন SMS-এ (টেলিটক ১৬২২২), ফি ৩০০ টাকা; ভর্তি পরীক্ষা ২৯ জানুয়ারি ২০২৭। আবেদন: butex.edu.bd।",
+      "entryId": 14
+    },
+    {
+      "id": 21,
+      "date": "2026-12-11",
+      "title": "কুয়েটে আবেদন শেষ, পরীক্ষা ৮ জানুয়ারি",
+      "body": "কুয়েটের ২০২৬-২৭ শিক্ষাবর্ষের ভর্তির আবেদন ১০ ডিসেম্বর ২০২৬ শেষ হয়েছে; কোনো সময় বাড়ানো হয়নি। ভর্তি পরীক্ষা ৮ জানুয়ারি ২০২৭, সকাল ৯:৩০–১২:৩০। আবেদন: admission.kuet.ac.bd।",
+      "entryId": 6
+    },
+    {
+      "id": 22,
+      "date": "2026-12-11",
+      "title": "জগন্নাথ বিশ্ববিদ্যালয় A ইউনিটে আবেদনের সময় একদিন বাড়ল",
+      "body": "জবি A ইউনিটের (বিজ্ঞান) আবেদনের শেষ তারিখ একদিন বাড়িয়ে ১১ ডিসেম্বর ২০২৬ রাত ১১:৫৯ করা হয়েছে। ভর্তি পরীক্ষা ১ জানুয়ারি ২০২৭, সকাল ১০:০০–১১:০০; প্রবেশপত্র ডাউনলোড ১৮–২৫ ডিসেম্বর ২০২৬। আবেদন: admission.jnu.ac.bd।",
+      "entryId": 4
+    },
+    {
+      "id": 23,
+      "date": "2026-12-11",
+      "title": "চট্টগ্রাম বিশ্ববিদ্যালয় A ইউনিটে আবেদন শুরু",
+      "body": "চট্টগ্রাম বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক (সম্মান) ভর্তির আবেদন ১০ ডিসেম্বর ২০২৬ থেকে শুরু হয়েছে; চলবে ১০ জানুয়ারি ২০২৭ পর্যন্ত। A ইউনিটের পরীক্ষা ৩০ জানুয়ারি ২০২৭, সকাল ১০:৩০। আবেদন: admission.cu.ac.bd।",
+      "entryId": 15
+    },
+    {
+      "id": 24,
+      "date": "2026-12-11",
+      "title": "খুলনা বিশ্ববিদ্যালয়ে ভর্তির আবেদন শুরু",
+      "body": "খুলনা বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক প্রথম বর্ষের ভর্তির আবেদন ১০ ডিসেম্বর ২০২৬ থেকে শুরু হয়েছে; চলবে ১০ জানুয়ারি ২০২৭ পর্যন্ত। A ও B ইউনিটের পরীক্ষা ৪ ফেব্রুয়ারি ২০২৭, C ও D ইউনিটের ৫ ফেব্রুয়ারি ২০২৭। আসন ১,১০৯টি। আবেদন: admission.ku.ac.bd।",
+      "entryId": 17
+    },
+    {
+      "id": 25,
+      "date": "2026-12-11",
+      "title": "রুয়েটের ভর্তি বিজ্ঞপ্তি প্রকাশিত",
+      "body": "রুয়েটের ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক ভর্তি বিজ্ঞপ্তি ২ ডিসেম্বর ২০২৬ প্রকাশিত হয়েছে। অনলাইন আবেদন ১২ ডিসেম্বর ২০২৬ সকাল ১০:০০ থেকে ৭ জানুয়ারি ২০২৭ বিকেল ৫:০০ পর্যন্ত; ভর্তি পরীক্ষা ২৮ জানুয়ারি ২০২৭। বিজ্ঞপ্তি: ruet.ac.bd।",
+      "entryId": 13
+    },
+    {
+      "id": 26,
+      "date": "2026-12-11",
+      "title": "জিএসটি গুচ্ছের ভর্তি বিজ্ঞপ্তি প্রকাশিত",
+      "body": "জিএসটি গুচ্ছের ২০২৬-২৭ শিক্ষাবর্ষের ভর্তি বিজ্ঞপ্তি প্রকাশিত হয়েছে। আবেদন ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০ থেকে ১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত; পরীক্ষা: C ইউনিট ১৯ মার্চ, B ইউনিট ২০ মার্চ, A ইউনিট ২৭ মার্চ ২০২৭। আবেদন: gstadmission.ac.bd।",
+      "entryId": 21
     }
   ]
 }
