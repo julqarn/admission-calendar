@@ -2,13 +2,13 @@
   "meta": {
     "title": "অ্যাডমিশন ক্যালেন্ডার ২০২৬-২৭",
     "session": "২০২৬-২৭",
-    "verificationDate": "2026-12-11",
+    "verificationDate": "2026-12-12",
     "scope": "বাংলাদেশের সরকারি বিশ্ববিদ্যালয়ের বিজ্ঞান / প্রকৌশল / প্রযুক্তি / কৃষি / মেডিকেল ভর্তি পরীক্ষা। বেসরকারি বিশ্ববিদ্যালয় এবং মানবিক ও ব্যবসায় শিক্ষা ইউনিট অন্তর্ভুক্ত নয়।",
     "totalEntries": 23,
     "totalUniversities": 49,
     "distinctUniversities": 48,
     "totalSources": 45,
-    "totalNotices": 26
+    "totalNotices": 27
   },
   "entries": [
     {
@@ -146,7 +146,7 @@
       "name": "Jagannath University (JnU)",
       "unit": "Unit A — Science",
       "category": "Independent",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "circularPublished": "Yes — 11-Nov-2026",
       "appStart": "2026-11-25",
       "appClose": "2026-12-11",
@@ -162,7 +162,7 @@
       "eligibility": "SSC 2023 or 2024, HSC 2026 only, no second-timers; combined ≥7.00, ≥3.00 each",
       "website": "https://admission.jnu.ac.bd",
       "circularLink": null,
-      "notes": "Application opened 25-Nov-2026 at 12:00 noon; closes 10-Dec-2026 11:59 PM. Verified against the official circular (11-Nov-2026) and the 25-Nov-2026 opening check. Supersedes Aug-2026 announcement. Extended by one day: applications now close 11-Dec-2026 11:59 PM (verified on jnuadmission.com Important Dates, 11-Dec-2026 — no separate extension notice published). Admit card download 18–25 Dec 2026.",
+      "notes": "Application opened 25-Nov-2026 at 12:00 noon; closes 10-Dec-2026 11:59 PM. Verified against the official circular (11-Nov-2026) and the 25-Nov-2026 opening check. Supersedes Aug-2026 announcement. Extended by one day: applications now close 11-Dec-2026 11:59 PM (verified on jnuadmission.com Important Dates, 11-Dec-2026 — no separate extension notice published). Admit card download 18–25 Dec 2026. Applications closed 11-Dec-2026 11:59 PM — verified 12-Dec-2026 on admission.jnu.ac.bd (notice confirms payment completion only until 11-Dec-2026 23:59 for already-registered applicants; no further extension).",
       "gpaRule": {
         "sscYears": [
           2023,
@@ -1344,7 +1344,7 @@
       "location": "Dhaka",
       "system": "Independent",
       "unit": "Unit A — Science",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": null,
       "website": "https://admission.jnu.ac.bd",
       "notes": null
@@ -1942,6 +1942,13 @@
       "title": "জিএসটি গুচ্ছের ভর্তি বিজ্ঞপ্তি প্রকাশিত",
       "body": "জিএসটি গুচ্ছের ২০২৬-২৭ শিক্ষাবর্ষের ভর্তি বিজ্ঞপ্তি প্রকাশিত হয়েছে। আবেদন ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০ থেকে ১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত; পরীক্ষা: C ইউনিট ১৯ মার্চ, B ইউনিট ২০ মার্চ, A ইউনিট ২৭ মার্চ ২০২৭। আবেদন: gstadmission.ac.bd।",
       "entryId": 21
+    },
+    {
+      "id": 27,
+      "date": "2026-12-12",
+      "title": "জগন্নাথ বিশ্ববিদ্যালয় A ইউনিটে আবেদন শেষ, পরীক্ষা ১ জানুয়ারি",
+      "body": "জগন্নাথ বিশ্ববিদ্যালয়ের A ইউনিটের (বিজ্ঞান) আবেদন ১১ ডিসেম্বর ২০২৬ রাত ১১:৫৯-এ শেষ হয়েছে; আর সময় বাড়ানো হয়নি। ভর্তি পরীক্ষা ১ জানুয়ারি ২০২৭, সকাল ১০:০০–১১:০০; প্রবেশপত্র ডাউনলোড ১৮–২৫ ডিসেম্বর ২০২৬। আবেদন: admission.jnu.ac.bd।",
+      "entryId": 4
     }
   ]
 }
