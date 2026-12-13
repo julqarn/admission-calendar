@@ -2,13 +2,13 @@
   "meta": {
     "title": "অ্যাডমিশন ক্যালেন্ডার ২০২৬-২৭",
     "session": "২০২৬-২৭",
-    "verificationDate": "2026-12-12",
+    "verificationDate": "2026-12-13",
     "scope": "বাংলাদেশের সরকারি বিশ্ববিদ্যালয়ের বিজ্ঞান / প্রকৌশল / প্রযুক্তি / কৃষি / মেডিকেল ভর্তি পরীক্ষা। বেসরকারি বিশ্ববিদ্যালয় এবং মানবিক ও ব্যবসায় শিক্ষা ইউনিট অন্তর্ভুক্ত নয়।",
     "totalEntries": 23,
     "totalUniversities": 49,
     "distinctUniversities": 48,
     "totalSources": 45,
-    "totalNotices": 27
+    "totalNotices": 28
   },
   "entries": [
     {
@@ -447,23 +447,23 @@
       "name": "RUET — Rajshahi University of Engineering & Technology",
       "unit": "Engineering",
       "category": "Engineering",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "circularPublished": "Yes — 02-Dec-2026",
       "appStart": "2026-12-12",
       "appClose": "2027-01-07",
       "fee": null,
       "examDate": "2027-01-28",
-      "examTime": "10:00–12:00 (MCQ); 12:30–13:30 (Drawing)",
-      "examStartTime": "10:00",
+      "examTime": "09:30–12:00 (MCQ); 12:15–13:15 (Drawing)",
+      "examStartTime": "09:30",
       "centres": "RUET, Rajshahi and BUET, Dhaka",
-      "admitCard": "From 18-Jan-2027",
-      "admitStart": "2027-01-18",
+      "admitCard": "From 20-Jan-2027",
+      "admitStart": "2027-01-20",
       "admitEnd": null,
       "resultDate": null,
       "eligibility": "SSC 2023/2024 GPA ≥4.00; HSC 2026 — Maths+Physics+Chemistry combined ≥13.00, ≥4.00 each",
       "website": "https://www.ruet.ac.bd",
       "circularLink": "https://www.ruet.ac.bd/notice/undergraduate-admission-circular-of-ruet-for-2026-27-session",
-      "notes": "Date announced 18-Nov-2026 by Steering Committee; no 2026-27 circular found on ruet.ac.bd as of 24-Nov-2026; moved from 14-Jan-2027; shortlist top 18,000; seats 1,235. Circular published 02-Dec-2026 (ruet.ac.bd): online applications 12-Dec-2026 10:00 to 07-Jan-2027 17:00; fee payment deadline 10-Jan-2027 12:00; eligible list 14-Jan-2027 17:00; admit card from 18-Jan-2027 17:00; exam 28-Jan-2027 (MCQ 10:00–12:00, Freehand Drawing & Visual Spatial Intelligence 12:30–13:30); results about 08-Feb-2027. Fee amount not legible in the scanned circular — not added.",
+      "notes": "Date announced 18-Nov-2026 by Steering Committee; no 2026-27 circular found on ruet.ac.bd as of 24-Nov-2026; moved from 14-Jan-2027; shortlist top 18,000; seats 1,235. Circular published 02-Dec-2026 (ruet.ac.bd): online applications 12-Dec-2026 10:00 to 07-Jan-2027 17:00; fee payment deadline 10-Jan-2027 12:00; eligible list 14-Jan-2027 17:00; admit card from 18-Jan-2027 17:00; exam 28-Jan-2027 (MCQ 10:00–12:00, Freehand Drawing & Visual Spatial Intelligence 12:30–13:30); results about 08-Feb-2027. Fee amount not legible in the scanned circular — not added. Applications opened 12-Dec-2026 10:00 as scheduled — verified 13-Dec-2026 on admission.ruet.ac.bd (closing 07-Jan-2027 17:00; no delay notice). Official portal schedule differs from the scanned circular summary above: admit card download from 20-Jan-2027 17:00; exam 28-Jan-2027 MCQ 09:30–12:00, Drawing 12:15–13:15 — portal values used.",
       "gpaRule": {
         "sscYears": [
           2023,
@@ -840,7 +840,7 @@
       "location": "Rajshahi",
       "system": "Engineering",
       "unit": "Engineering",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 1235,
       "website": "https://www.ruet.ac.bd",
       "notes": null
@@ -1949,6 +1949,13 @@
       "title": "জগন্নাথ বিশ্ববিদ্যালয় A ইউনিটে আবেদন শেষ, পরীক্ষা ১ জানুয়ারি",
       "body": "জগন্নাথ বিশ্ববিদ্যালয়ের A ইউনিটের (বিজ্ঞান) আবেদন ১১ ডিসেম্বর ২০২৬ রাত ১১:৫৯-এ শেষ হয়েছে; আর সময় বাড়ানো হয়নি। ভর্তি পরীক্ষা ১ জানুয়ারি ২০২৭, সকাল ১০:০০–১১:০০; প্রবেশপত্র ডাউনলোড ১৮–২৫ ডিসেম্বর ২০২৬। আবেদন: admission.jnu.ac.bd।",
       "entryId": 4
+    },
+    {
+      "id": 28,
+      "date": "2026-12-13",
+      "title": "রুয়েটে আবেদন শুরু",
+      "body": "রুয়েটের ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক ভর্তির অনলাইন আবেদন ১২ ডিসেম্বর ২০২৬ সকাল ১০:০০ থেকে শুরু হয়েছে; চলবে ৭ জানুয়ারি ২০২৭ বিকেল ৫:০০ পর্যন্ত। ভর্তি পরীক্ষা ২৮ জানুয়ারি ২০২৭, সকাল ৯:৩০–১২:০০ (MCQ) ও ১২:১৫–১:১৫ (Drawing)। আবেদন: admission.ruet.ac.bd।",
+      "entryId": 13
     }
   ]
 }
