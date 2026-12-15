@@ -2,13 +2,13 @@
   "meta": {
     "title": "অ্যাডমিশন ক্যালেন্ডার ২০২৬-২৭",
     "session": "২০২৬-২৭",
-    "verificationDate": "2026-12-13",
+    "verificationDate": "2026-12-15",
     "scope": "বাংলাদেশের সরকারি বিশ্ববিদ্যালয়ের বিজ্ঞান / প্রকৌশল / প্রযুক্তি / কৃষি / মেডিকেল ভর্তি পরীক্ষা। বেসরকারি বিশ্ববিদ্যালয় এবং মানবিক ও ব্যবসায় শিক্ষা ইউনিট অন্তর্ভুক্ত নয়।",
     "totalEntries": 23,
     "totalUniversities": 49,
     "distinctUniversities": 48,
     "totalSources": 45,
-    "totalNotices": 28
+    "totalNotices": 29
   },
   "entries": [
     {
@@ -738,11 +738,11 @@
       "name": "GST Cluster — General, Science & Technology (20 universities)",
       "unit": "A Unit — Science",
       "category": "GST Cluster",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "circularPublished": "Yes — Dec-2026",
       "appStart": "2026-12-15",
       "appClose": "2027-01-15",
-      "fee": null,
+      "fee": "1,500",
       "examDate": "2027-03-27",
       "examTime": "11:00–12:00",
       "examStartTime": "11:00",
@@ -754,7 +754,7 @@
       "eligibility": "A Unit: SSC & HSC GPA ≥3.00 each, total ≥6.50; B & C Units: ≥2.75 each, total ≥6.00",
       "website": "https://gstadmission.ac.bd",
       "circularLink": null,
-      "notes": "2026-27 circular on gstadmission.ac.bd (verified 11-Dec-2026): applications 15-Dec-2026 12:00 to 15-Jan-2027 23:59; exams C 19-Mar-2027, B 20-Mar-2027, A 27-Mar-2027, 11:00–12:00; Architecture drawing test 27-Mar-2027 15:00–16:00. Fee not shown in the circular; 2026-27 prospectus not yet posted (only 2025-26 available). B Unit 19-Mar-2027, C & D Units 20-Mar-2027. Total seats 16,093 across 20 universities. Coordinator: PSTU.",
+      "notes": "2026-27 circular on gstadmission.ac.bd (verified 11-Dec-2026): applications 15-Dec-2026 12:00 to 15-Jan-2027 23:59; exams C 19-Mar-2027, B 20-Mar-2027, A 27-Mar-2027, 11:00–12:00; Architecture drawing test 27-Mar-2027 15:00–16:00. Applications opened 15-Dec-2026 12:00 as scheduled — verified 15-Dec-2026 on gstadmission.ac.bd (online application ongoing, start-application active, no delay notice). Official 2026-27 prospectus fee: 1,500 payable online; Architecture drawing test additional 600. B Unit 19-Mar-2027, C & D Units 20-Mar-2027. Total seats 16,093 across 20 universities. Coordinator: PSTU.",
       "gpaRule": null
     },
     {
@@ -1044,7 +1044,7 @@
       "location": "Kushtia",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 2515,
       "website": "https://gstadmission.ac.bd",
       "notes": "GST total seats 16,093"
@@ -1056,7 +1056,7 @@
       "location": "Tangail",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 875,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1068,7 +1068,7 @@
       "location": "Patuakhali",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 950,
       "website": "https://gstadmission.ac.bd",
       "notes": "GST seat pool (all units); agri faculties via Agriculture Cluster — duplicate university, different seat pool"
@@ -1080,7 +1080,7 @@
       "location": "Noakhali",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 1611,
       "website": "https://gstadmission.ac.bd",
       "notes": "Joint convener (VC, NSTU)"
@@ -1092,7 +1092,7 @@
       "location": "Trishal, Mymensingh",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 1175,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1104,7 +1104,7 @@
       "location": "Jashore",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 1030,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1116,7 +1116,7 @@
       "location": "Pabna",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 830,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1128,7 +1128,7 @@
       "location": "Rangpur",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 1395,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1140,7 +1140,7 @@
       "location": "Gopalganj",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 1580,
       "website": "https://gstadmission.ac.bd",
       "notes": "Formerly BSMRSTU"
@@ -1152,7 +1152,7 @@
       "location": "Barishal",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 1570,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1164,7 +1164,7 @@
       "location": "Rangamati",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 190,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1176,7 +1176,7 @@
       "location": "Sirajganj",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 850,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1188,7 +1188,7 @@
       "location": "Gazipur",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 220,
       "website": "https://gstadmission.ac.bd",
       "notes": "Formerly Gazipur Digital University"
@@ -1200,7 +1200,7 @@
       "location": "Netrokona",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 390,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1212,7 +1212,7 @@
       "location": "Jamalpur",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 204,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1224,7 +1224,7 @@
       "location": "Chandpur",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 90,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1236,7 +1236,7 @@
       "location": "Kishoreganj",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 126,
       "website": "https://gstadmission.ac.bd",
       "notes": "Bangabandhu Sheikh Mujibur Rahman University, Kishoreganj"
@@ -1248,7 +1248,7 @@
       "location": "Sunamganj",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 172,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1260,7 +1260,7 @@
       "location": "Pirojpur",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 160,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1272,7 +1272,7 @@
       "location": "Naogaon",
       "system": "GST Cluster",
       "unit": "A Unit — Science",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": 160,
       "website": "https://gstadmission.ac.bd",
       "notes": null
@@ -1956,6 +1956,13 @@
       "title": "রুয়েটে আবেদন শুরু",
       "body": "রুয়েটের ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক ভর্তির অনলাইন আবেদন ১২ ডিসেম্বর ২০২৬ সকাল ১০:০০ থেকে শুরু হয়েছে; চলবে ৭ জানুয়ারি ২০২৭ বিকেল ৫:০০ পর্যন্ত। ভর্তি পরীক্ষা ২৮ জানুয়ারি ২০২৭, সকাল ৯:৩০–১২:০০ (MCQ) ও ১২:১৫–১:১৫ (Drawing)। আবেদন: admission.ruet.ac.bd।",
       "entryId": 13
+    },
+    {
+      "id": 29,
+      "date": "2026-12-15",
+      "title": "জিএসটি গুচ্ছে আবেদন শুরু",
+      "body": "জিএসটি গুচ্ছের ২০২৬-২৭ শিক্ষাবর্ষের অনলাইন আবেদন ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০ থেকে শুরু হয়েছে; চলবে ১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত। আবেদন ফি ১,৫০০ টাকা (আর্কিটেকচার ড্রইং পরীক্ষার জন্য অতিরিক্ত ৬০০ টাকা)। A ইউনিটের পরীক্ষা ২৭ মার্চ ২০২৭, সকাল ১১:০০–১২:০০। আবেদন: gstadmission.ac.bd।",
+      "entryId": 21
     }
   ]
 }
