@@ -2,13 +2,13 @@
   "meta": {
     "title": "অ্যাডমিশন ক্যালেন্ডার ২০২৬-২৭",
     "session": "২০২৬-২৭",
-    "verificationDate": "2026-12-15",
+    "verificationDate": "2026-12-16",
     "scope": "বাংলাদেশের সরকারি বিশ্ববিদ্যালয়ের বিজ্ঞান / প্রকৌশল / প্রযুক্তি / কৃষি / মেডিকেল ভর্তি পরীক্ষা। বেসরকারি বিশ্ববিদ্যালয় এবং মানবিক ও ব্যবসায় শিক্ষা ইউনিট অন্তর্ভুক্ত নয়।",
     "totalEntries": 23,
     "totalUniversities": 49,
     "distinctUniversities": 48,
-    "totalSources": 45,
-    "totalNotices": 29
+    "totalSources": 49,
+    "totalNotices": 33
   },
   "entries": [
     {
@@ -182,7 +182,7 @@
       "name": "Agriculture Cluster (Krishi Guccho) — 9 universities",
       "unit": "Agriculture / Veterinary / Fisheries (combined test)",
       "category": "Agriculture Cluster",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "circularPublished": "Yes — 19-Nov-2026",
       "appStart": "2026-11-25",
       "appClose": "2026-12-15",
@@ -191,14 +191,14 @@
       "examTime": "11:00–12:00",
       "examStartTime": "11:00",
       "centres": "All 9 member universities",
-      "admitCard": null,
-      "admitStart": null,
+      "admitCard": "From 27-Dec-2026",
+      "admitStart": "2026-12-27",
       "admitEnd": null,
-      "resultDate": null,
+      "resultDate": "2027-01-07",
       "eligibility": "SSC 2022/2023/2024, HSC 2025/2026 Science with Biology, Chemistry, Physics, Maths; GPA ≥4.00 each, combined ≥8.00",
       "website": "https://acas.edu.bd",
       "circularLink": null,
-      "notes": "Application opened 25-Nov-2026; closes 15-Dec-2026. Majority/circular figures confirmed 25-Nov-2026: exam 02-Jan-2027 11:00-12:00, fee 1,600, seats 3,795 (circular PDF images circulated 24-Nov-2026). Minority conflict remains flagged: Samakal / Bangladesh Today report 03-Jan-2027, fee 1,200, seats 3,805. UGC 09-Nov-2026 guidance was for tests from Feb 2027 — date may be revised. Coordinator: SAU. acas.edu.bd returned 503 on 24-Nov-2026, so circular PDF could not be verified directly from the portal.",
+      "notes": "Application opened 25-Nov-2026; closes 15-Dec-2026. Majority/circular figures confirmed 25-Nov-2026: exam 02-Jan-2027 11:00-12:00, fee 1,600, seats 3,795 (circular PDF images circulated 24-Nov-2026). Minority conflict remains flagged: Samakal / Bangladesh Today report 03-Jan-2027, fee 1,200, seats 3,805. UGC 09-Nov-2026 guidance was for tests from Feb 2027 — date may be revised. Coordinator: SAU. acas.edu.bd returned 503 on 24-Nov-2026, so circular PDF could not be verified directly from the portal. Applications closed 15-Dec-2026 — verified 16-Dec-2026 on acas.edu.bd (official timeline: application-fee submission 25/11–15/12, admit-card download 27/12, admission test 02/01, result 07/01; eligibility-check button disabled, no apply button, no extension notice — notice page lists only the two 23-Nov-2026 notices). The official timeline confirms the exam on 02-Jan-2027, resolving the flagged minority 03-Jan conflict in favour of 02-Jan.",
       "gpaRule": {
         "sscYears": [
           2022,
@@ -273,20 +273,20 @@
       "status": "Application Ongoing",
       "circularPublished": "Yes — 17-Nov-2026",
       "appStart": "2026-11-22",
-      "appClose": "2026-12-15",
+      "appClose": "2026-12-18",
       "fee": "800 + 1.2% service charge",
       "examDate": "2027-01-10",
       "examTime": null,
       "examStartTime": "11:00",
       "centres": "JU campus, Savar (reported)",
-      "admitCard": "From 25-Dec-2026",
+      "admitCard": "From 25-Dec-2026 14:00",
       "admitStart": "2026-12-25",
       "admitEnd": null,
       "resultDate": null,
       "eligibility": "SSC 2023/2024, HSC 2025/2026; combined ≥7.50, ≥3.50 each incl. 4th subject",
       "website": "https://admission.juniv.edu",
       "circularLink": "https://bachelor.ju-admission.com/uploads/notice/22_18_11_26_09_17_15document.pdf",
-      "notes": "Exam date is a TENTATIVE WINDOW only: 10-21 Jan 2027 (excl. Fri/Sat/govt holidays); final date Not Announced. Result within 7 days of exam. Seats 424.",
+      "notes": "Exam date is a TENTATIVE WINDOW only: 10-21 Jan 2027 (excl. Fri/Sat/govt holidays); final date Not Announced. Result within 7 days of exam. Seats 424. Application deadline extended by 3 days to 18-Dec-2026 23:59 — verified 16-Dec-2026 on admission.juniv.edu (urgent notice dated 15-Dec-2026; A and D Units shown ongoing with active new-application buttons; other conditions unchanged). Admit-card download starts 25-Dec-2026 14:00.",
       "gpaRule": {
         "sscYears": [
           2023,
@@ -310,20 +310,20 @@
       "status": "Application Ongoing",
       "circularPublished": "Yes — 17-Nov-2026",
       "appStart": "2026-11-22",
-      "appClose": "2026-12-15",
+      "appClose": "2026-12-18",
       "fee": "800 + 1.2% service charge",
       "examDate": "2027-01-10",
       "examTime": null,
       "examStartTime": "11:00",
       "centres": "JU campus, Savar (reported)",
-      "admitCard": "From 25-Dec-2026",
+      "admitCard": "From 25-Dec-2026 14:00",
       "admitStart": "2026-12-25",
       "admitEnd": null,
       "resultDate": null,
       "eligibility": "SSC 2023/2024, HSC 2025/2026; combined ≥8.00, ≥3.50 each incl. 4th subject",
       "website": "https://admission.juniv.edu",
       "circularLink": "https://bachelor.ju-admission.com/uploads/notice/22_18_11_26_09_17_15document.pdf",
-      "notes": "Exam date is a TENTATIVE WINDOW only: 10-21 Jan 2027; final date Not Announced. Result within 7 days of exam. Seats 316.",
+      "notes": "Exam date is a TENTATIVE WINDOW only: 10-21 Jan 2027; final date Not Announced. Result within 7 days of exam. Seats 316. Application deadline extended by 3 days to 18-Dec-2026 23:59 — verified 16-Dec-2026 on admission.juniv.edu (urgent notice dated 15-Dec-2026; A and D Units shown ongoing with active new-application buttons; other conditions unchanged). Admit-card download starts 25-Dec-2026 14:00.",
       "gpaRule": {
         "sscYears": [
           2023,
@@ -423,11 +423,11 @@
       "name": "Hajee Mohammad Danesh Science & Technology University (HSTU)",
       "unit": "Units A & B (Science)",
       "category": "Independent",
-      "status": "Exam Date Announced",
-      "circularPublished": null,
-      "appStart": null,
-      "appClose": null,
-      "fee": null,
+      "status": "Application Ongoing",
+      "circularPublished": "Yes — 13-Dec-2026",
+      "appStart": "2026-12-15",
+      "appClose": "2027-01-15",
+      "fee": "1,000 per unit (+200 Architecture)",
       "examDate": "2027-01-24",
       "examTime": null,
       "examStartTime": "11:00",
@@ -438,8 +438,8 @@
       "resultDate": null,
       "eligibility": null,
       "website": "https://hstu.ac.bd",
-      "circularLink": null,
-      "notes": "Exam window 24-28 Jan 2027. Unit-wise dates and time Not Announced. Prior-year fee 1,000 is not a 2026-27 figure.",
+      "circularLink": "https://hstu.ac.bd/uploads/admission_2027/admission_circular_updated_13_12_26.pdf",
+      "notes": "Exam window 24-28 Jan 2027. Unit-wise dates and time Not Announced. Prior-year fee 1,000 is not a 2026-27 figure. Undergraduate Admission Circular 2027 published 13-Dec-2026 on hstu.ac.bd — verified 16-Dec-2026: online applications 15-Dec-2026 to 15-Jan-2027 via admission.hstu.ac.bd, fee 1,000 taka per unit plus 200 taka for Architecture; admission test 24–28 Jan 2027.",
       "gpaRule": null
     },
     {
@@ -681,9 +681,9 @@
       "name": "Comilla University (CoU)",
       "unit": "Unit A — Science & Engineering",
       "category": "Independent",
-      "status": "Exam Date Announced",
-      "circularPublished": "No — committee decision 11-Nov-2026 only",
-      "appStart": "2026-12-10",
+      "status": "Application Ongoing",
+      "circularPublished": "Yes — 15-Dec-2026",
+      "appStart": "2026-12-15",
       "appClose": "2026-12-31",
       "fee": null,
       "examDate": "2027-02-05",
@@ -697,7 +697,7 @@
       "eligibility": null,
       "website": "https://www.cou.ac.bd",
       "circularLink": null,
-      "notes": "Application 10-31 Dec 2026 is REPORTED (some posts say 10-30 Dec) — not in a full circular. Centres reported, Dhaka unconfirmed. Checked cou.ac.bd 11-Dec-2026: no 2026-27 UG admission notice on the official site at all; press reports opening postponed to 15-Dec-2026 (deadline 31-Dec) — unconfirmed officially; recheck on 16-Dec-2026.",
+      "notes": "Opening confirmed 16-Dec-2026: the cou.ac.bd homepage popup links to the official admission portal cou-admission.com, which shows Admission 2026-27 online application 15–31 Dec 2026, Open; Unit A (Science) exam 05-Feb-2027 11:00. Portal notices dated 15-Dec-2026: admission circular, prospectus and seat matrix. The main cou.ac.bd notice list had not yet been updated with the circular. Fee and eligibility not yet confirmed from the portal summary — not added. Centres Cumilla, Chattogram, Rajshahi reported earlier; Dhaka unconfirmed.",
       "gpaRule": null
     },
     {
@@ -936,7 +936,7 @@
       "location": "Mymensingh",
       "system": "Agriculture Cluster",
       "unit": "Agriculture",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": 1066,
       "website": "https://acas.edu.bd",
       "notes": "Cluster test 02-Jan-2027"
@@ -948,7 +948,7 @@
       "location": "Gazipur",
       "system": "Agriculture Cluster",
       "unit": "Agriculture",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": 510,
       "website": "https://acas.edu.bd",
       "notes": "Formerly BSMRAU"
@@ -960,7 +960,7 @@
       "location": "Dhaka",
       "system": "Agriculture Cluster",
       "unit": "Agriculture",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": 705,
       "website": "https://acas.edu.bd",
       "notes": "Cluster coordinator 2026-27"
@@ -972,7 +972,7 @@
       "location": "Patuakhali",
       "system": "Agriculture Cluster",
       "unit": "Agriculture",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": 473,
       "website": "https://acas.edu.bd",
       "notes": "Also in GST Cluster for non-agri faculties — see GST list; counted once in distinct-university total"
@@ -984,7 +984,7 @@
       "location": "Chattogram",
       "system": "Agriculture Cluster",
       "unit": "Veterinary / Animal Sciences",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": 275,
       "website": "https://acas.edu.bd",
       "notes": null
@@ -996,7 +996,7 @@
       "location": "Sylhet",
       "system": "Agriculture Cluster",
       "unit": "Agriculture",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": 431,
       "website": "https://acas.edu.bd",
       "notes": null
@@ -1008,7 +1008,7 @@
       "location": "Khulna",
       "system": "Agriculture Cluster",
       "unit": "Agriculture",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": 150,
       "website": "https://acas.edu.bd",
       "notes": null
@@ -1020,7 +1020,7 @@
       "location": "Habiganj",
       "system": "Agriculture Cluster",
       "unit": "Agriculture",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": 99,
       "website": "https://acas.edu.bd",
       "notes": null
@@ -1032,7 +1032,7 @@
       "location": "Kurigram",
       "system": "Agriculture Cluster",
       "unit": "Agriculture",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": 86,
       "website": "https://acas.edu.bd",
       "notes": null
@@ -1380,7 +1380,7 @@
       "location": "Dinajpur",
       "system": "Independent",
       "unit": "Units A & B",
-      "status": "Exam Date Announced",
+      "status": "Application Ongoing",
       "seats": null,
       "website": "https://hstu.ac.bd",
       "notes": "Not in GST 2026-27"
@@ -1392,7 +1392,7 @@
       "location": "Cumilla",
       "system": "Independent",
       "unit": "Unit A — Science & Engineering",
-      "status": "Exam Date Announced",
+      "status": "Application Ongoing",
       "seats": null,
       "website": "https://www.cou.ac.bd",
       "notes": "Not in GST 2026-27"
@@ -1758,6 +1758,38 @@
       "verified": "2026-27 circular: applications 15-Dec-2026 12:00 to 15-Jan-2027 23:59; exams C 19-Mar, B 20-Mar, A 27-Mar-2027 11:00-12:00; Architecture drawing 27-Mar 15:00-16:00; eligibility A 3.00/6.50, B&C 2.75/6.00; fee not shown",
       "sourceDate": "11-Dec-2026",
       "status": "Verified — official portal"
+    },
+    {
+      "system": "Agriculture Cluster",
+      "source": "ACAS official portal",
+      "url": "https://acas.edu.bd",
+      "verified": "Applications closed 15-Dec-2026, no extension (timeline: fee submission 25/11–15/12, admit download 27/12, test 02/01, result 07/01; eligibility-check disabled; notice page only two 23-Nov-2026 notices)",
+      "sourceDate": "16-Dec-2026",
+      "status": "Verified — official portal"
+    },
+    {
+      "system": "Independent — JU",
+      "source": "JU official admission portal + urgent notice 15-Dec-2026",
+      "url": "https://admission.juniv.edu",
+      "verified": "Application deadline extended 3 days to 18-Dec-2026 23:59 for all units incl. A and D; other conditions unchanged; admit-card download from 25-Dec-2026 14:00",
+      "sourceDate": "15-Dec-2026",
+      "status": "Verified — official portal"
+    },
+    {
+      "system": "Independent — CoU",
+      "source": "CoU official admission portal (linked from cou.ac.bd homepage)",
+      "url": "https://cou-admission.com",
+      "verified": "Admission 2026-27 online application 15–31 Dec 2026, Open; Unit A exam 05-Feb-2027 11:00; circular/prospectus/seat matrix notices dated 15-Dec-2026",
+      "sourceDate": "15-Dec-2026",
+      "status": "Verified — official portal"
+    },
+    {
+      "system": "Independent — HSTU",
+      "source": "HSTU Undergraduate Admission Circular 2027, 13-Dec-2026",
+      "url": "https://hstu.ac.bd/uploads/admission_2027/admission_circular_updated_13_12_26.pdf",
+      "verified": "Online applications 15-Dec-2026 to 15-Jan-2027 via admission.hstu.ac.bd; fee 1,000 per unit + 200 Architecture; test 24–28 Jan 2027",
+      "sourceDate": "13-Dec-2026",
+      "status": "Verified — official circular"
     }
   ],
   "notices": [
@@ -1963,6 +1995,34 @@
       "title": "জিএসটি গুচ্ছে আবেদন শুরু",
       "body": "জিএসটি গুচ্ছের ২০২৬-২৭ শিক্ষাবর্ষের অনলাইন আবেদন ১৫ ডিসেম্বর ২০২৬ দুপুর ১২:০০ থেকে শুরু হয়েছে; চলবে ১৫ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত। আবেদন ফি ১,৫০০ টাকা (আর্কিটেকচার ড্রইং পরীক্ষার জন্য অতিরিক্ত ৬০০ টাকা)। A ইউনিটের পরীক্ষা ২৭ মার্চ ২০২৭, সকাল ১১:০০–১২:০০। আবেদন: gstadmission.ac.bd।",
       "entryId": 21
+    },
+    {
+      "id": 30,
+      "date": "2026-12-16",
+      "title": "কৃষি গুচ্ছে আবেদন শেষ, পরীক্ষা ২ জানুয়ারি",
+      "body": "কৃষি গুচ্ছের ২০২৬-২৭ শিক্ষাবর্ষের ভর্তির আবেদন ১৫ ডিসেম্বর ২০২৬ শেষ হয়েছে; কোনো সময় বাড়ানো হয়নি। প্রবেশপত্র ডাউনলোড ২৭ ডিসেম্বর ২০২৬ থেকে, ভর্তি পরীক্ষা ২ জানুয়ারি ২০২৭, সকাল ১১:০০–১২:০০; ফলাফল ৭ জানুয়ারি ২০২৭। তথ্য: acas.edu.bd।",
+      "entryId": 5
+    },
+    {
+      "id": 31,
+      "date": "2026-12-16",
+      "title": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ে আবেদনের সময় বাড়ল",
+      "body": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের A ও D ইউনিটসহ সব ইউনিটে অনলাইন আবেদনের সময় ৩ দিন বাড়িয়ে ১৮ ডিসেম্বর ২০২৬ রাত ১১:৫৯ পর্যন্ত করা হয়েছে (১৫ ডিসেম্বরের জরুরি বিজ্ঞপ্তি); অন্যান্য শর্ত অপরিবর্তিত। প্রবেশপত্র ডাউনলোড শুরু ২৫ ডিসেম্বর ২০২৬ দুপুর ২:০০। আবেদন: admission.juniv.edu।",
+      "entryId": 7
+    },
+    {
+      "id": 32,
+      "date": "2026-12-16",
+      "title": "কুমিল্লা বিশ্ববিদ্যালয় A ইউনিটে আবেদন শুরু",
+      "body": "কুমিল্লা বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক ভর্তির অনলাইন আবেদন ১৫ ডিসেম্বর ২০২৬ থেকে শুরু হয়েছে; চলবে ৩১ ডিসেম্বর ২০২৬ পর্যন্ত। A ইউনিটের (বিজ্ঞান) পরীক্ষা ৫ ফেব্রুয়ারি ২০২৭, সকাল ১১:০০। আবেদন: cou-admission.com (cou.ac.bd থেকে লিংক করা)।",
+      "entryId": 19
+    },
+    {
+      "id": 33,
+      "date": "2026-12-16",
+      "title": "হাবিপ্রবিতে ভর্তির আবেদন শুরু",
+      "body": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ের (হাবিপ্রবি) ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক ভর্তি বিজ্ঞপ্তি ১৩ ডিসেম্বর ২০২৬ প্রকাশিত হয়েছে। অনলাইন আবেদন ১৫ ডিসেম্বর ২০২৬ থেকে ১৫ জানুয়ারি ২০২৭ পর্যন্ত; ফি ইউনিটপ্রতি ১,০০০ টাকা (আর্কিটেকচারের জন্য অতিরিক্ত ২০০ টাকা)। ভর্তি পরীক্ষা ২৪–২৮ জানুয়ারি ২০২৭। আবেদন: admission.hstu.ac.bd।",
+      "entryId": 12
     }
   ]
 }
