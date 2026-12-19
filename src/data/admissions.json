@@ -2,13 +2,13 @@
   "meta": {
     "title": "অ্যাডমিশন ক্যালেন্ডার ২০২৬-২৭",
     "session": "২০২৬-২৭",
-    "verificationDate": "2026-12-16",
+    "verificationDate": "2026-12-19",
     "scope": "বাংলাদেশের সরকারি বিশ্ববিদ্যালয়ের বিজ্ঞান / প্রকৌশল / প্রযুক্তি / কৃষি / মেডিকেল ভর্তি পরীক্ষা। বেসরকারি বিশ্ববিদ্যালয় এবং মানবিক ও ব্যবসায় শিক্ষা ইউনিট অন্তর্ভুক্ত নয়।",
     "totalEntries": 23,
     "totalUniversities": 49,
     "distinctUniversities": 48,
-    "totalSources": 49,
-    "totalNotices": 33
+    "totalSources": 51,
+    "totalNotices": 35
   },
   "entries": [
     {
@@ -155,14 +155,14 @@
       "examTime": "10:00–11:00",
       "examStartTime": "10:00",
       "centres": "Dhaka (reported)",
-      "admitCard": "18-Dec-2026 to 25-Dec-2026",
+      "admitCard": "18-Dec-2026 3:01 PM to 26-Dec-2026",
       "admitStart": "2026-12-18",
-      "admitEnd": "2026-12-25",
+      "admitEnd": "2026-12-26",
       "resultDate": null,
       "eligibility": "SSC 2023 or 2024, HSC 2026 only, no second-timers; combined ≥7.00, ≥3.00 each",
       "website": "https://admission.jnu.ac.bd",
       "circularLink": null,
-      "notes": "Application opened 25-Nov-2026 at 12:00 noon; closes 10-Dec-2026 11:59 PM. Verified against the official circular (11-Nov-2026) and the 25-Nov-2026 opening check. Supersedes Aug-2026 announcement. Extended by one day: applications now close 11-Dec-2026 11:59 PM (verified on jnuadmission.com Important Dates, 11-Dec-2026 — no separate extension notice published). Admit card download 18–25 Dec 2026. Applications closed 11-Dec-2026 11:59 PM — verified 12-Dec-2026 on admission.jnu.ac.bd (notice confirms payment completion only until 11-Dec-2026 23:59 for already-registered applicants; no further extension).",
+      "notes": "Application opened 25-Nov-2026 at 12:00 noon; closes 10-Dec-2026 11:59 PM. Verified against the official circular (11-Nov-2026) and the 25-Nov-2026 opening check. Supersedes Aug-2026 announcement. Extended by one day: applications now close 11-Dec-2026 11:59 PM (verified on jnuadmission.com Important Dates, 11-Dec-2026 — no separate extension notice published). Admit card download 18 Dec 2026 3:01 PM to 26 Dec 2026 (official site jnuadmission.com Important Dates, verified 18-Dec-2026 morning; supersedes the earlier 18–25 Dec window). Applications closed 11-Dec-2026 11:59 PM — verified 12-Dec-2026 on admission.jnu.ac.bd (notice confirms payment completion only until 11-Dec-2026 23:59 for already-registered applicants; no further extension).",
       "gpaRule": {
         "sscYears": [
           2023,
@@ -270,7 +270,7 @@
       "name": "Jahangirnagar University (JU)",
       "unit": "A Unit — Mathematical & Physical Sciences",
       "category": "Independent",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "circularPublished": "Yes — 17-Nov-2026",
       "appStart": "2026-11-22",
       "appClose": "2026-12-18",
@@ -286,7 +286,7 @@
       "eligibility": "SSC 2023/2024, HSC 2025/2026; combined ≥7.50, ≥3.50 each incl. 4th subject",
       "website": "https://admission.juniv.edu",
       "circularLink": "https://bachelor.ju-admission.com/uploads/notice/22_18_11_26_09_17_15document.pdf",
-      "notes": "Exam date is a TENTATIVE WINDOW only: 10-21 Jan 2027 (excl. Fri/Sat/govt holidays); final date Not Announced. Result within 7 days of exam. Seats 424. Application deadline extended by 3 days to 18-Dec-2026 23:59 — verified 16-Dec-2026 on admission.juniv.edu (urgent notice dated 15-Dec-2026; A and D Units shown ongoing with active new-application buttons; other conditions unchanged). Admit-card download starts 25-Dec-2026 14:00.",
+      "notes": "Exam date is a TENTATIVE WINDOW only: 10-21 Jan 2027 (excl. Fri/Sat/govt holidays); final date Not Announced. Result within 7 days of exam. Seats 424. Application deadline extended by 3 days to 18-Dec-2026 23:59 — verified 16-Dec-2026 on admission.juniv.edu (urgent notice dated 15-Dec-2026; A and D Units shown ongoing with active new-application buttons; other conditions unchanged). Admit-card download starts 25-Dec-2026 14:00. Applications closed 18-Dec-2026 23:59 — verified 19-Dec-2026 on the official JU admission site (admission.juniv.edu, now juadmission.org): notice board's latest notices are the 15-Dec-2026 revised/urgent extension notices, nothing dated 16–19 Dec, important-dates window ended 18 Dec 23:59 with no ongoing badge, and the new-application link redirects to the homepage with no application form. No further extension. Exam remains the tentative 10–21 Jan 2027 window; final date Not Announced.",
       "gpaRule": {
         "sscYears": [
           2023,
@@ -307,7 +307,7 @@
       "name": "Jahangirnagar University (JU)",
       "unit": "D Unit — Biological Sciences",
       "category": "Independent",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "circularPublished": "Yes — 17-Nov-2026",
       "appStart": "2026-11-22",
       "appClose": "2026-12-18",
@@ -323,7 +323,7 @@
       "eligibility": "SSC 2023/2024, HSC 2025/2026; combined ≥8.00, ≥3.50 each incl. 4th subject",
       "website": "https://admission.juniv.edu",
       "circularLink": "https://bachelor.ju-admission.com/uploads/notice/22_18_11_26_09_17_15document.pdf",
-      "notes": "Exam date is a TENTATIVE WINDOW only: 10-21 Jan 2027; final date Not Announced. Result within 7 days of exam. Seats 316. Application deadline extended by 3 days to 18-Dec-2026 23:59 — verified 16-Dec-2026 on admission.juniv.edu (urgent notice dated 15-Dec-2026; A and D Units shown ongoing with active new-application buttons; other conditions unchanged). Admit-card download starts 25-Dec-2026 14:00.",
+      "notes": "Exam date is a TENTATIVE WINDOW only: 10-21 Jan 2027; final date Not Announced. Result within 7 days of exam. Seats 316. Application deadline extended by 3 days to 18-Dec-2026 23:59 — verified 16-Dec-2026 on admission.juniv.edu (urgent notice dated 15-Dec-2026; A and D Units shown ongoing with active new-application buttons; other conditions unchanged). Admit-card download starts 25-Dec-2026 14:00. Applications closed 18-Dec-2026 23:59 — verified 19-Dec-2026 on the official JU admission site (admission.juniv.edu, now juadmission.org): notice board's latest notices are the 15-Dec-2026 revised/urgent extension notices, nothing dated 16–19 Dec, important-dates window ended 18 Dec 23:59 with no ongoing badge, and the new-application link redirects to the homepage with no application form. No further extension. Exam remains the tentative 10–21 Jan 2027 window; final date Not Announced.",
       "gpaRule": {
         "sscYears": [
           2023,
@@ -344,24 +344,36 @@
       "name": "Shahjalal University of Science and Technology (SUST)",
       "unit": "Units A (Science) / B",
       "category": "Independent",
-      "status": "Exam Date Announced",
-      "circularPublished": "No — test-date notices only",
-      "appStart": null,
-      "appClose": null,
-      "fee": null,
+      "status": "Circular Published",
+      "circularPublished": "Yes — verified 19-Dec-2026 on official admission portal",
+      "appStart": "2026-12-20",
+      "appClose": "2027-01-02",
+      "fee": "1,250 (A Group#1 / B) / 1,400 (A Group#2 — Architecture)",
       "examDate": "2027-01-17",
-      "examTime": null,
-      "examStartTime": "11:00",
+      "examTime": "A Unit 17-Jan-2027 14:30–16:00; B Unit 18-Jan-2027 14:30–16:00",
+      "examStartTime": "14:30",
       "centres": null,
-      "admitCard": null,
+      "admitCard": "From 72 hours before the exam",
       "admitStart": null,
       "admitEnd": null,
       "resultDate": null,
-      "eligibility": null,
+      "eligibility": "SSC 2023/2024 GPA ≥3.00; HSC 2025/2026 GPA ≥3.00 (general/madrasah/technical or equivalent)",
       "website": "https://admission.sust.edu.bd",
       "circularLink": null,
-      "notes": "Exam window 17-18 Jan 2027, rescheduled from 26-27 Jan 2027. Unit allocation and time Not Announced. Fee figures circulating (1,200-1,400) are previous-session figures.",
-      "gpaRule": null
+      "notes": "Exam window 17-18 Jan 2027, rescheduled from 26-27 Jan 2027. Official admission portal verified 19-Dec-2026: online application 20-Dec-2026 08:00 to 02-Jan-2027 at admission.sust.edu.bd; A Group#1 exam 17-Jan-2027 14:30–16:00, fee 1,250; A Group#2 (Architecture, incl. Group#1 subjects) same exam plus additional 1-hour drawing exam, fee 1,400; B Unit exam 18-Jan-2027 14:30–16:00, fee 1,250. GCE A-Level/IAL applicants pay additional 500 per unit; Dhaka exam centre additional 300 per unit. Seat plan and admit card download from 72 hours before the exam; reporting by 14:00. Minimum GPA: HSC 2025/2026 GPA 3.00, SSC 2023/2024 GPA 3.00.",
+      "gpaRule": {
+        "sscYears": [
+          2023,
+          2024
+        ],
+        "hscYears": [
+          2025,
+          2026
+        ],
+        "sscMin": 3.0,
+        "hscMin": 3.0,
+        "secondTime": true
+      }
     },
     {
       "id": 10,
@@ -1320,7 +1332,7 @@
       "location": "Savar, Dhaka",
       "system": "Independent",
       "unit": "A Unit & D Unit",
-      "status": "Application Ongoing",
+      "status": "Exam Date Announced",
       "seats": null,
       "website": "https://admission.juniv.edu",
       "notes": "A 424 + D 316 seats"
@@ -1368,7 +1380,7 @@
       "location": "Sylhet",
       "system": "Independent",
       "unit": "Units A / B",
-      "status": "Exam Date Announced",
+      "status": "Circular Published",
       "seats": null,
       "website": "https://admission.sust.edu.bd",
       "notes": "Not in GST 2026-27"
@@ -1790,6 +1802,22 @@
       "verified": "Online applications 15-Dec-2026 to 15-Jan-2027 via admission.hstu.ac.bd; fee 1,000 per unit + 200 Architecture; test 24–28 Jan 2027",
       "sourceDate": "13-Dec-2026",
       "status": "Verified — official circular"
+    },
+    {
+      "system": "Independent — JU",
+      "source": "JU official admission site (admission.juniv.edu / juadmission.org) notice board + important dates",
+      "url": "https://admission.juniv.edu",
+      "verified": "Applications closed 18-Dec-2026 23:59, no further extension (latest notices 15-Dec-2026; application window ended, new-application link redirects to homepage); exam still tentative 10–21 Jan 2027, final date Not Announced",
+      "sourceDate": "19-Dec-2026",
+      "status": "Verified — official portal"
+    },
+    {
+      "system": "Independent — SUST",
+      "source": "SUST official admission portal",
+      "url": "https://admission.sust.edu.bd",
+      "verified": "Online application 20-Dec-2026 08:00 to 02-Jan-2027; A Group#1 exam 17-Jan-2027 14:30–16:00 fee 1,250, A Group#2 (Architecture) fee 1,400 + 1-hour drawing, B exam 18-Jan-2027 14:30–16:00 fee 1,250; HSC 2025/2026 and SSC 2023/2024 GPA ≥3.00; admit card from 72 hours before exam",
+      "sourceDate": "19-Dec-2026",
+      "status": "Verified — official portal"
     }
   ],
   "notices": [
@@ -1944,7 +1972,7 @@
       "id": 22,
       "date": "2026-12-11",
       "title": "জগন্নাথ বিশ্ববিদ্যালয় A ইউনিটে আবেদনের সময় একদিন বাড়ল",
-      "body": "জবি A ইউনিটের (বিজ্ঞান) আবেদনের শেষ তারিখ একদিন বাড়িয়ে ১১ ডিসেম্বর ২০২৬ রাত ১১:৫৯ করা হয়েছে। ভর্তি পরীক্ষা ১ জানুয়ারি ২০২৭, সকাল ১০:০০–১১:০০; প্রবেশপত্র ডাউনলোড ১৮–২৫ ডিসেম্বর ২০২৬। আবেদন: admission.jnu.ac.bd।",
+      "body": "জবি A ইউনিটের (বিজ্ঞান) আবেদনের শেষ তারিখ একদিন বাড়িয়ে ১১ ডিসেম্বর ২০২৬ রাত ১১:৫৯ করা হয়েছে। ভর্তি পরীক্ষা ১ জানুয়ারি ২০২৭, সকাল ১০:০০–১১:০০; প্রবেশপত্র ডাউনলোড ১৮ ডিসেম্বর ২০২৬ বিকেল ৩:০১ থেকে ২৬ ডিসেম্বর ২০২৬। আবেদন: admission.jnu.ac.bd।",
       "entryId": 4
     },
     {
@@ -1979,7 +2007,7 @@
       "id": 27,
       "date": "2026-12-12",
       "title": "জগন্নাথ বিশ্ববিদ্যালয় A ইউনিটে আবেদন শেষ, পরীক্ষা ১ জানুয়ারি",
-      "body": "জগন্নাথ বিশ্ববিদ্যালয়ের A ইউনিটের (বিজ্ঞান) আবেদন ১১ ডিসেম্বর ২০২৬ রাত ১১:৫৯-এ শেষ হয়েছে; আর সময় বাড়ানো হয়নি। ভর্তি পরীক্ষা ১ জানুয়ারি ২০২৭, সকাল ১০:০০–১১:০০; প্রবেশপত্র ডাউনলোড ১৮–২৫ ডিসেম্বর ২০২৬। আবেদন: admission.jnu.ac.bd।",
+      "body": "জগন্নাথ বিশ্ববিদ্যালয়ের A ইউনিটের (বিজ্ঞান) আবেদন ১১ ডিসেম্বর ২০২৬ রাত ১১:৫৯-এ শেষ হয়েছে; আর সময় বাড়ানো হয়নি। ভর্তি পরীক্ষা ১ জানুয়ারি ২০২৭, সকাল ১০:০০–১১:০০; প্রবেশপত্র ডাউনলোড ১৮ ডিসেম্বর ২০২৬ বিকেল ৩:০১ থেকে ২৬ ডিসেম্বর ২০২৬। আবেদন: admission.jnu.ac.bd।",
       "entryId": 4
     },
     {
@@ -2023,6 +2051,20 @@
       "title": "হাবিপ্রবিতে ভর্তির আবেদন শুরু",
       "body": "হাজী মোহাম্মদ দানেশ বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ের (হাবিপ্রবি) ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক ভর্তি বিজ্ঞপ্তি ১৩ ডিসেম্বর ২০২৬ প্রকাশিত হয়েছে। অনলাইন আবেদন ১৫ ডিসেম্বর ২০২৬ থেকে ১৫ জানুয়ারি ২০২৭ পর্যন্ত; ফি ইউনিটপ্রতি ১,০০০ টাকা (আর্কিটেকচারের জন্য অতিরিক্ত ২০০ টাকা)। ভর্তি পরীক্ষা ২৪–২৮ জানুয়ারি ২০২৭। আবেদন: admission.hstu.ac.bd।",
       "entryId": 12
+    },
+    {
+      "id": 34,
+      "date": "2026-12-19",
+      "title": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় A ও D ইউনিটে আবেদন শেষ",
+      "body": "জাহাঙ্গীরনগর বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের A ও D ইউনিটের অনলাইন আবেদন ১৮ ডিসেম্বর ২০২৬ রাত ১১:৫৯-এ শেষ হয়েছে; আর সময় বাড়ানো হয়নি। প্রবেশপত্র ডাউনলোড শুরু ২৫ ডিসেম্বর ২০২৬ থেকে। ভর্তি পরীক্ষার সম্ভাব্য সময় ১০–২১ জানুয়ারি ২০২৭; চূড়ান্ত তারিখ এখনো ঘোষণা হয়নি। তথ্য: admission.juniv.edu।",
+      "entryId": 7
+    },
+    {
+      "id": 35,
+      "date": "2026-12-19",
+      "title": "শাবিপ্রবিতে ভর্তির বিজ্ঞপ্তি প্রকাশিত, আবেদন ২০ ডিসেম্বর থেকে",
+      "body": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ের (শাবিপ্রবি) ২০২৬-২৭ শিক্ষাবর্ষের ভর্তির অনলাইন আবেদন ২০ ডিসেম্বর ২০২৬ সকাল ৮:০০ থেকে ২ জানুয়ারি ২০২৭ পর্যন্ত চলবে। A ইউনিটের পরীক্ষা ১৭ জানুয়ারি ২০২৭, দুপুর ২:৩০–৪:০০; আবেদন ফি ১,২৫০ টাকা (আর্কিটেকচারসহ A Group#2-এর জন্য ১,৪০০ টাকা)। আবেদন: admission.sust.edu.bd।",
+      "entryId": 9
     }
   ]
 }
