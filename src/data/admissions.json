@@ -2,13 +2,13 @@
   "meta": {
     "title": "অ্যাডমিশন ক্যালেন্ডার ২০২৬-২৭",
     "session": "২০২৬-২৭",
-    "verificationDate": "2026-12-19",
+    "verificationDate": "2026-12-20",
     "scope": "বাংলাদেশের সরকারি বিশ্ববিদ্যালয়ের বিজ্ঞান / প্রকৌশল / প্রযুক্তি / কৃষি / মেডিকেল ভর্তি পরীক্ষা। বেসরকারি বিশ্ববিদ্যালয় এবং মানবিক ও ব্যবসায় শিক্ষা ইউনিট অন্তর্ভুক্ত নয়।",
-    "totalEntries": 23,
-    "totalUniversities": 49,
-    "distinctUniversities": 48,
-    "totalSources": 51,
-    "totalNotices": 35
+    "totalEntries": 22,
+    "totalUniversities": 48,
+    "distinctUniversities": 47,
+    "totalSources": 50,
+    "totalNotices": 36
   },
   "entries": [
     {
@@ -344,7 +344,7 @@
       "name": "Shahjalal University of Science and Technology (SUST)",
       "unit": "Units A (Science) / B",
       "category": "Independent",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "circularPublished": "Yes — verified 19-Dec-2026 on official admission portal",
       "appStart": "2026-12-20",
       "appClose": "2027-01-02",
@@ -770,32 +770,6 @@
       "gpaRule": null
     },
     {
-      "id": 22,
-      "name": "DUET — Dhaka University of Engineering & Technology, Gazipur",
-      "unit": "B.Sc. Engineering / B.Arch.",
-      "category": "Engineering",
-      "status": "Not Yet Announced",
-      "circularPublished": null,
-      "appStart": null,
-      "appClose": null,
-      "fee": null,
-      "examDate": null,
-      "examTime": null,
-      "examStartTime": null,
-      "centres": null,
-      "admitCard": null,
-      "admitStart": null,
-      "admitEnd": null,
-      "resultDate": null,
-      "eligibility": "Diploma-only: Diploma in Engineering holders only; HSC Science does NOT qualify",
-      "website": "https://www.duet.ac.bd",
-      "circularLink": null,
-      "notes": "NOT an HSC route. Latest on duet.ac.bd is Admission Test 2026, Session 2025-26 prospectus. Do not use HSC dates/fees from aggregator sites.",
-      "gpaRule": {
-        "diplomaOnly": true
-      }
-    },
-    {
       "id": 23,
       "name": "AFMC — Armed Forces Medical College",
       "unit": "MBBS",
@@ -868,18 +842,6 @@
       "seats": null,
       "website": "https://www.cuet.ac.bd",
       "notes": "Seats 931 is 2024-25, not confirmed 2026-27"
-    },
-    {
-      "id": 5,
-      "name": "Dhaka University of Engineering & Technology, Gazipur",
-      "shortName": "DUET",
-      "location": "Gazipur",
-      "system": "Engineering",
-      "unit": "B.Sc. Engineering / B.Arch.",
-      "status": "Not Yet Announced",
-      "seats": null,
-      "website": "https://www.duet.ac.bd",
-      "notes": "Diploma-only — not an HSC route"
     },
     {
       "id": 6,
@@ -1380,7 +1342,7 @@
       "location": "Sylhet",
       "system": "Independent",
       "unit": "Units A / B",
-      "status": "Circular Published",
+      "status": "Application Ongoing",
       "seats": null,
       "website": "https://admission.sust.edu.bd",
       "notes": "Not in GST 2026-27"
@@ -1466,14 +1428,6 @@
       "verified": "19-Sep-2026: CUET announces date for 2026-27 test (23-Jan-2027 tentative)",
       "sourceDate": "19-Sep-2026",
       "status": "Verified — official news"
-    },
-    {
-      "system": "Engineering — DUET",
-      "source": "DUET official prospectus PDF",
-      "url": "https://www.duet.ac.bd/storage/admission/2026-05-14-1778738035-2061240507.pdf",
-      "verified": "Admission Test 2026, Session 2025-26, diploma-only",
-      "sourceDate": "2026",
-      "status": "Verified — official PDF"
     },
     {
       "system": "Engineering — BUTEX",
@@ -2064,6 +2018,13 @@
       "date": "2026-12-19",
       "title": "শাবিপ্রবিতে ভর্তির বিজ্ঞপ্তি প্রকাশিত, আবেদন ২০ ডিসেম্বর থেকে",
       "body": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ের (শাবিপ্রবি) ২০২৬-২৭ শিক্ষাবর্ষের ভর্তির অনলাইন আবেদন ২০ ডিসেম্বর ২০২৬ সকাল ৮:০০ থেকে ২ জানুয়ারি ২০২৭ পর্যন্ত চলবে। A ইউনিটের পরীক্ষা ১৭ জানুয়ারি ২০২৭, দুপুর ২:৩০–৪:০০; আবেদন ফি ১,২৫০ টাকা (আর্কিটেকচারসহ A Group#2-এর জন্য ১,৪০০ টাকা)। আবেদন: admission.sust.edu.bd।",
+      "entryId": 9
+    },
+    {
+      "id": 36,
+      "date": "2026-12-20",
+      "title": "শাবিপ্রবিতে ভর্তির আবেদন শুরু",
+      "body": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ের (শাবিপ্রবি) ২০২৬-২৭ শিক্ষাবর্ষের ভর্তির অনলাইন আবেদন ২০ ডিসেম্বর ২০২৬ থেকে শুরু হয়েছে; চলবে ২ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত। A ইউনিটের পরীক্ষা ১৭ জানুয়ারি ২০২৭, দুপুর ২:৩০–৪:০০; আবেদন ফি ১,২৫০ টাকা (আর্কিটেকচারসহ A Group#2-এর জন্য ১,৪০০ টাকা)। আবেদন: admission.sust.edu.bd।",
       "entryId": 9
     }
   ]
