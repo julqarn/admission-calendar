@@ -2,13 +2,13 @@
   "meta": {
     "title": "অ্যাডমিশন ক্যালেন্ডার ২০২৬-২৭",
     "session": "২০২৬-২৭",
-    "verificationDate": "2026-12-20",
+    "verificationDate": "2026-12-23",
     "scope": "বাংলাদেশের সরকারি বিশ্ববিদ্যালয়ের বিজ্ঞান / প্রকৌশল / প্রযুক্তি / কৃষি / মেডিকেল ভর্তি পরীক্ষা। বেসরকারি বিশ্ববিদ্যালয় এবং মানবিক ও ব্যবসায় শিক্ষা ইউনিট অন্তর্ভুক্ত নয়।",
     "totalEntries": 22,
     "totalUniversities": 48,
     "distinctUniversities": 47,
     "totalSources": 50,
-    "totalNotices": 36
+    "totalNotices": 37
   },
   "entries": [
     {
@@ -418,8 +418,8 @@
       "fee": null,
       "examDate": "2027-01-23",
       "examTime": null,
-      "examStartTime": "11:00",
-      "centres": null,
+      "examStartTime": null,
+      "centres": "Chattogram only",
       "admitCard": null,
       "admitStart": null,
       "admitEnd": null,
@@ -427,7 +427,7 @@
       "eligibility": null,
       "website": "https://www.cuet.ac.bd",
       "circularLink": null,
-      "notes": "Exam date 23-Jan-2027 is TENTATIVE / PROBABLE only (announced 19-Sep-2026, pending Academic Council approval). Seats 931 is a 2024-25 figure — not confirmed for 2026-27. Live check 11-Dec-2026: the 19-Sep-2026 news detail page returns \"Data Not Found\" and the Admission section states no test is scheduled — 23-Jan-2027 remains tentative only.",
+      "notes": "Exam date 23-Jan-2027 (Saturday) finalised at CUET's 167th Academic Council meeting on 21-Dec-2026 and shown on the official cuet.ac.bd homepage ticker (checked 23-Dec-2026) — no longer tentative. Test in MCQ format, no exam centre outside Chattogram. Detailed circular with application dates, fee, eligibility and seats not yet published as of 23-Dec-2026; admission section still states no test is scheduled and admissioncuet.ac.bd was unreachable. Seats 931 is a 2024-25 figure — not confirmed for 2026-27.",
       "gpaRule": null
     },
     {
@@ -1423,11 +1423,11 @@
     },
     {
       "system": "Engineering — CUET",
-      "source": "CUET official news",
-      "url": "https://beta.cuet.ac.bd/news",
-      "verified": "19-Sep-2026: CUET announces date for 2026-27 test (23-Jan-2027 tentative)",
-      "sourceDate": "19-Sep-2026",
-      "status": "Verified — official news"
+      "source": "CUET official website (homepage ticker)",
+      "url": "https://www.cuet.ac.bd",
+      "verified": "23-Dec-2026: homepage ticker states 2026-27 undergraduate admission test on 23-Jan-2027, detailed information to be published on website; circular with application dates/fee/eligibility not yet published",
+      "sourceDate": "23-Dec-2026",
+      "status": "Verified — official website"
     },
     {
       "system": "Engineering — BUTEX",
@@ -2026,6 +2026,13 @@
       "title": "শাবিপ্রবিতে ভর্তির আবেদন শুরু",
       "body": "শাহজালাল বিজ্ঞান ও প্রযুক্তি বিশ্ববিদ্যালয়ের (শাবিপ্রবি) ২০২৬-২৭ শিক্ষাবর্ষের ভর্তির অনলাইন আবেদন ২০ ডিসেম্বর ২০২৬ থেকে শুরু হয়েছে; চলবে ২ জানুয়ারি ২০২৭ রাত ১১:৫৯ পর্যন্ত। A ইউনিটের পরীক্ষা ১৭ জানুয়ারি ২০২৭, দুপুর ২:৩০–৪:০০; আবেদন ফি ১,২৫০ টাকা (আর্কিটেকচারসহ A Group#2-এর জন্য ১,৪০০ টাকা)। আবেদন: admission.sust.edu.bd।",
       "entryId": 9
+    },
+    {
+      "id": 37,
+      "date": "2026-12-23",
+      "title": "চুয়েটের ভর্তি পরীক্ষা ২৩ জানুয়ারি, বিজ্ঞপ্তি বাকি",
+      "body": "চট্টগ্রাম প্রকৌশল ও প্রযুক্তি বিশ্ববিদ্যালয়ের (চুয়েট) ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক ভর্তি পরীক্ষা ২৩ জানুয়ারি ২০২৭ (শনিবার) অনুষ্ঠিত হবে — তারিখটি এখন আনুষ্ঠানিকভাবে চূড়ান্ত, আর সম্ভাব্য নয়। পরীক্ষা MCQ পদ্ধতিতে হবে এবং চট্টগ্রামের বাইরে কোনো কেন্দ্র থাকবে না। আবেদনের তারিখ, ফি ও যোগ্যতাসহ বিস্তারিত বিজ্ঞপ্তি এখনো প্রকাশিত হয়নি। তথ্য: cuet.ac.bd।",
+      "entryId": 11
     }
   ]
 }
